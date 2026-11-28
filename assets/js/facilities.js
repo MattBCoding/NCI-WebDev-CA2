@@ -2,7 +2,7 @@
 
 //This is the gym box
 document.getElementById("gym-info").onclick = function () {
-  alert("Gym\n\nThe gym is open every day from 6am to 12pm to all members. All equipment, weights and machines are free for members and their guests to use.");
+  alert("Gym\n\nThe gym is open every day from 6am to 12am to all members. All equipment, weights and machines are free for members and their guests to use.");
   return false;
 };
 
