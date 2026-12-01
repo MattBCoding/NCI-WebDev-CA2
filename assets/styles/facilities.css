@@ -65,7 +65,7 @@ section h4 {
 #gym {
   margin: 0 0 1.25rem 0;
   padding: 16px 0;
-  background-color: #eef2f6;     /* Colour to stay consistent with the other pages */
+  /* background-color: #eef2f6;     /* Colour to stay consistent with the other pages */
   border: 1px solid #333333;     
 }
 
@@ -94,7 +94,7 @@ section h4 {
 #studio {
   margin: 0 0 20px 0;
   padding: 14px 0;
-  background-color: #eef2f6;
+ /* background-color: #eef2f6;*/
   border: 1px solid #333333;
 }
 
@@ -123,7 +123,7 @@ section h4 {
 #pool {
   margin: 0 0 20px 0;
   padding: 16px 0;
-  background-color: #eef2f6;
+  /* background-color: #eef2f6; */
   border: 1px solid #333333;
 }
 
@@ -152,7 +152,7 @@ section h4 {
 #spa {
   margin: 0 0 20px 0;
   padding: 16px 0;
-  background-color: #eef2f6;
+  /*background-color: #eef2f6;*/
   border: 1px solid #333333;
 }
 
@@ -181,7 +181,7 @@ section h4 {
 #locker-room {
   margin: 0 0 20px 0;
   padding: 16px 0;
-  background-color: #eef2f6;
+  /*background-color: #eef2f6;*/
   border: 1px solid #333333;
 }
 
@@ -211,7 +211,7 @@ section h4 {
 #request-tour {
   margin: 0 0 20px 0;
   padding: 16px 0 32px 0;
-  background-color: #eef2f6;
+  /*background-color: #eef2f6;*/
   border: 1px solid #333333;
   text-align: center;
 }
