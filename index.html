@@ -188,9 +188,63 @@
           </div>
         </section>
 
-        <!-- Todays classes -->
-        <section>
-          <h2>Today's Classes</h2>
+        <!-- Todays classes section -->
+        <section class="p-4 py-8">
+          <h2 class="h1 fg-primary">Today's Classes</h2>
+
+          <!-- Class rows - one under the other as per wireframe -->
+          <div class="space-y-4">
+            <!-- Class 1 - Todays Class - Docklands Ride & Burn -->
+            <!-- data-category will be used for the filter -->
+            <div class="card" data-category="cardio">
+              <div class="card-body">
+                <p class="text-sm fg-2 mb-1">07:30 AM - 45 mins</p>
+                <h3 class="h4 fg-primary">Docklands Ride & Burn</h3>
+                <p class="text-sm">Coach Ciara • High Energy • Studio 1</p>
+                <p class="mb-0">
+                  Rhythm-based indoor cycling synced to house and techno tracks.
+                  Start your morning before your 9 AM lecture.
+                </p>
+                <button type="button" class="btn btn-solid theme-primary mt-3">
+                  Book Spot
+                </button>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime HYROX Engine -->
+            <!-- data-category will be used for the filter -->
+            <div class="card" data-category="strength">
+              <div class="card-body">
+                <p class="text-sm fg-2 mb-1">01:15 PM - 45 mins</p>
+                <h3 class="h4 fg-primary">Lunchtime HYROX Engine</h3>
+                <p class="text-sm">Coach Darragh • Conditioning • Turf Zone</p>
+                <p class="mb-0">
+                  Sled pushes, SkiErg intervals, and functional circuits
+                  designed to build stamina fast.
+                </p>
+                <button type="button" class="btn btn-solid theme-primary mt-3">
+                  Book Spot
+                </button>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+            <!-- data-category will be used for the filter -->
+            <div class="card" data-category="mobility">
+              <div class="card-body">
+                <p class="text-sm fg-2 mb-1">06:00 PM - 50 mins</p>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+                <p class="text-sm">Coach Aoife • Core & Mobility • Studio 2</p>
+                <p class="mb-0">
+                  Slow-burn resistance training to undo hours hunched over a
+                  laptop in the NCI library.
+                </p>
+                <button type="button" class="btn btn-solid theme-primary mt-3">
+                  Book Spot
+                </button>
+              </div>
+            </div>
+          </div>
         </section>
 
         <!-- Members reviews -->
