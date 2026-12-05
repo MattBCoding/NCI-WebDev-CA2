@@ -279,8 +279,78 @@
         </section>
 
         <!-- Members reviews -->
-        <section>
-          <h2>Members Reviews</h2>
+        <section class="bg-subtle-primary p-4 py-8">
+          <h2 class="h1 fg-primary">Members Reviews</h2>
+
+          <!-- Review cards - one under the other on mobile, as per wireframe -->
+          <div class="space-y-4">
+            <!-- Review 1 - Cristiano Ronaldo -->
+            <!-- The figure will group everything as one item/frame so, the score, comment, and reviewer are the same item  -->
+            <figure class="card">
+              <div class="card-body">
+                <!-- This time I needed to use the aria-label for acessbility as we have the star icons -->
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+                <!-- The blockquote is also for acessbility - vision impaired using screen readers will know the quotes are from a specific person as it is tight together using the figure -->
+                <blockquote class="blockquote">
+                  <p>
+                    "Literally a two-minute walk from my business lectures at
+                    NCI. The lighting is unreal, the equipment is brand new, and
+                    the iced protein coffees at the front desk are dangerous for
+                    my bank account."
+                  </p>
+                </blockquote>
+                <!-- The figcaption assigns this specific figure to someone so, in this case, this figure (review) is labeled to Cristiano Ronaldo -->
+                <figcaption class="blockquote-footer mb-0">
+                  Cristiano Ronaldo, 3rd Year Marketing (NCI)
+                </figcaption>
+              </div>
+            </figure>
+
+            <!-- Review 2 - Lionel Messi -->
+            <figure class="card">
+              <div class="card-body">
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+
+                <blockquote class="blockquote">
+                  <p>
+                    "Switched from a big-box gym in the city centre and haven't
+                    looked back. You actually get a squat rack at 5 PM, and
+                    jumping into the sauna and cold plunge after a heavy leg day
+                    is elite."
+                  </p>
+                </blockquote>
+
+                <figcaption class="blockquote-footer mb-0">
+                  Lionel Messi, MSc Data Analytics (NCI)
+                </figcaption>
+              </div>
+            </figure>
+
+            <!-- Review 3 - Ronaldinho Gaucho -->
+            <figure class="card">
+              <div class="card-body">
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+
+                <blockquote class="blockquote">
+                  <p>
+                    "The Saturday morning Docklands Run Club into a group
+                    stretch is the best way I’ve met people since moving to
+                    Dublin. Doesn’t feel intimidating at all—just really good
+                    energy."
+                  </p>
+                </blockquote>
+                <figcaption class="blockquote-footer mb-0">
+                  Ronaldinho Gaucho, Computing Student (NCI)
+                </figcaption>
+              </div>
+            </figure>
+          </div>
         </section>
 
         <!-- Membership banner -->
