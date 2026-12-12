@@ -40,3 +40,13 @@ Homepage (index) styles */
     width: 25%;
   }
 }
+
+/* Another media query for 1024px or wider screens */
+@media (min-width: 1024px){
+  /* Facilities cards side by side, all 3 cards */
+  .facilities-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
