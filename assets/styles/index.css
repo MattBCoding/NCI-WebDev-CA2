@@ -1,6 +1,17 @@
 /* CSS - Igor Cartacho
 Homepage (index) styles */
 
+/* Seeting up day tabs to scroll to the sides on smaller screens.
+Note, I have tested and everything seems to be fine for iPhone, etc... but when testing on Galaxy A55 for example, it will not fitting*/
+.class-days {
+  overflow-x: auto;
+}
+
+/* Day` buttons use all free space so it cuts the blank space at the end */
+.class-days button {
+  flex-grow: 1;
+}
+
 /* Media quert for 768px or wider screens*/
 @media (min-width: 768px) {
   /* Hero buttons - side by side for wider screens */
@@ -39,10 +50,16 @@ Homepage (index) styles */
   .hero-tiles > div {
     width: 25%;
   }
-}
 
+  /* Today classes title on the left and the days on the right, as per wireframe */
+  .classes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
 /* Another media query for 1024px or wider screens */
-@media (min-width: 1024px){
+@media (min-width: 1024px) {
   /* Facilities cards side by side, all 3 cards */
   .facilities-cards {
     display: grid;
