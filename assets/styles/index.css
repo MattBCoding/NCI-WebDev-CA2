@@ -34,4 +34,9 @@ Homepage (index) styles */
     padding: 3rem 1.5rem;
     text-align: center;
   }
+
+  /* Info tiles - 4 in one row for wider screens */
+  .hero-tiles > div {
+    width: 25%;
+  }
 }
