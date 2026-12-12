@@ -32,6 +32,8 @@
     />
     <!-- Link to custom CSS file -->
     <link rel="stylesheet" href="./assets/styles/style.css" />
+    <!-- Comming here so it overides the style.css as the browser reads from top to botton -->
+    <link rel="stylesheet" href="./assets/styles/index.css" />
     <!-- Link to custom JavaScript file - as its a module we don't need defer -->
     <script type="module" src="./assets/js/script.js"></script>
   </head>
@@ -65,33 +67,42 @@
         <!-- Home page content - Igor -->
 
         <!-- Hero section -->
-        <section class="bg-1 p-4 py-8 text-center">
-          <h2 class="h1 fg-primary">
-            Sweat Between Lectures. Recover by the Liffey.
-          </h2>
+        <section class="p-4 py-8">
+          <!-- Hero banner class that will adjust the hero section (image on the background) -->
+          <div class="hero-banner">
+            <div class="hero-content">
+              <h2 class="h1 fg-primary">
+                Sweat Between Lectures. Recover by the Liffey.
+              </h2>
 
-          <p class="text-lg">
-            A next-gen training space and recovery club in the heart of Dublin
-            Docklands—built for NCI students, creators, and movers.
-          </p>
+              <p class="text-lg">
+                A next-gen training space and recovery club in the heart of
+                Dublin Docklands—built for NCI students, creators, and movers.
+              </p>
 
-          <!-- Two buttons  -->
-          <div class="d-flex flex-column gap-3">
-            <a class="btn btn-outline theme-primary" href="./membership.html"
-              >Placeholder - pending</a
-            >
-            <a class="btn btn-outline theme-primary" href="./facilities.html"
-              >Explore Facilities</a
-            >
+              <!-- Two buttons  -->
+              <div class="d-flex flex-column gap-3 hero-buttons">
+                <a
+                  class="btn btn-outline theme-primary"
+                  href="./membership.html"
+                  >Placeholder - pending</a
+                >
+                <a
+                  class="btn btn-outline theme-primary"
+                  href="./facilities.html"
+                  >Explore Facilities</a
+                >
+              </div>
+            </div>
+
+            <!-- Hero Image -->
+
+            <img
+              src="./assets/images/homepage_gym-with-docks-view.jpg"
+              alt="Modern gym with cardio machines in a rea with big windows with water view"
+              class="img-fluid rounded-3 mt-6 hero-img"
+            />
           </div>
-
-          <!-- Hero Image -->
-
-          <img
-            src="./assets/images/homepage_gym-with-docks-view.jpg"
-            alt="Modern gym with cardio machines in a rea with big windows with water view"
-            class="img-fluid rounded-3 mt-6"
-          />
 
           <!-- Key info tiles - 2 per row as mobile wireframe -->
 
