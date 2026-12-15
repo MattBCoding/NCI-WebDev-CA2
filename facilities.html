@@ -156,12 +156,12 @@
               <h3>Classes</h3>
             </div>
             <div class="row">
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-2">
                <p>The studio is a large area that can cater for large classes.A dedicated space for instructor-led classes such as HIIT, cycling, yoga, or Pilates, separated from louder zones to manage acoustics and foot traffic.</p>
                <p>Pilate classes take place every Monday, Wednesday and Friday from 6am - 7am and 1800pm - 1900pm</p>
               </div>
 
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-1">
                 <div class="image-slot">
                   <img
                     src="./assets/images/studio.jpg"
@@ -171,7 +171,7 @@
                 </div>
               </div>
 
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-3">
                 <h4>Overview</h4>
                  <p>The studio is free for all members to use.</p>
                 <p>There are a variety of classes available for all members.</p>
@@ -215,11 +215,11 @@
               <h2>Spa</h2>
             </div>
             <div class="row">
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-2">
                 <p>Our spa is focused on being a recovery and wellness area that is adjacent to the pool. There is a sauna, steam room and ice cold plunge. There is a water refill station and seating for those who require it. Complementary towels are available at reception for those who require them.</p>
                 <p></p>
               </div>
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-1">
                 <div class="image-slot">
                   <img
                     src="./assets/images/spa.jpg"
@@ -228,7 +228,7 @@
                   />
                 </div>
               </div>
-              <div class="col-12 col-md-6">
+              <div class="col-12 col-md-6 order-md-3">
                 <h4>Overview</h4>
                 <p>Our Spa has a sauna, steam room and cold plung available all day.</p>
               </div>
@@ -270,7 +270,6 @@
           <div class="container">
             <h2 class="text-center">Request a Tour</h2>
             <p></p>
-            <p></p>
             <div>
               <div class="text-center">
                 <a href="./contact.html" class="btn btn-outline-dark">Request Tour</a>
@@ -279,6 +278,47 @@
           </div>
         </section>
       </main>
+
+        <!-- This is for the Gym pop-up when key information is selected -->
+<div class="info-modal" id="gym-info-modal">
+  <div class="info-modal-box">
+    <button type="button" class="btn btn-dark btn-sm" id="gym-info-modal-x">X</button>
+    <h3>Gym Information</h3>
+    <p>The gym is open every day from 6am to 12am to all members. All equipment, weights and machines are free for members and their guests to use.</p>
+    <button type="button" class="btn btn-dark" id="gym-info-modal-close">Close</button>
+  </div>
+</div>
+
+<!-- This is for the Studio pop-up when key information is selected -->
+<div class="info-modal" id="studio-info-modal">
+  <div class="info-modal-box">
+    <button type="button" class="btn btn-dark btn-sm" id="studio-info-modal-x">X</button>
+    <h3>Studio Information</h3>
+    <p>The studio is free for all members and runs a variety of classes throughout the week. Please ensure the Studio is free if using outside of class times.</p>
+    <button type="button" class="btn btn-dark" id="studio-info-modal-close">Close</button>
+  </div>
+</div>
+
+<!--  This is for the Pool & Spa pop-up for when the key information is selected -->
+<div class="info-modal" id="spa-info-modal">
+  <div class="info-modal-box">
+    <button type="button" class="btn btn-dark btn-sm" id="spa-info-modal-x">X</button>
+    <h3>Pool &amp; Spa Information</h3>
+    <p>The pool and spa are open from 7am to 9pm. The Sauna is set to 90 degrees and the cold plunge is like ice. Please shower before using the pool.</p>
+    <button type="button" class="btn btn-dark" id="spa-info-modal-close">Close</button>
+  </div>
+</div>
+
+<!-- This is for the Locker Room pop-up when the information is selected -->
+<div class="info-modal" id="locker-info-modal">
+  <div class="info-modal-box">
+    <button type="button" class="btn btn-dark btn-sm" id="locker-info-modal-x">X</button>
+    <h3>Locker Room Information</h3>
+    <p>Lockers are free to use during your visit and have a unique code options. Please bring your own padlock if you would feel more comfortable.</p>
+    <button type="button" class="btn btn-dark" id="locker-info-modal-close">Close</button>
+  </div>
+</div>
+
       <footer class="container-fluid bg-1 mt-8 p-4">
         <div class="row mb-9 pb-9 md:mb-0 md:pb-0">
           <div class="col-12 md:col-4 lg:col-3">

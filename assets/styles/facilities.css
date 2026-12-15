@@ -73,6 +73,47 @@ section h4 {
   max-width: none;              
 }
 
+
+/* The dark area covering the screen, hidden until a box is clicked */
+.info-modal {
+  display: none;
+  position: fixed;               /* fixed keeps it on screen even if the page*/
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 2000;
+}
+
+/* The white box */
+.info-modal-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 600px;
+  max-height: 90%;
+  overflow-y: auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+/* Black writing in white box */
+.info-modal-box h3 {
+  margin: 16px 0 8px 0;
+  color: #000000;
+}
+
+.info-modal-box p {
+  margin: 0 0 20px 0;
+  color: #000000;
+}
+
 @media (min-width: 768px) {
   #gym .container {
     display: grid;
