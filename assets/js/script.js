@@ -23,6 +23,30 @@ if (contactForm && confirmDialog) {
     const confirmName = document.getElementById('confirmName');
     const confirmEmail = document.getElementById('confirmEmail');
 
+    // Shounak Roy JavaScript Code
+    // Pre-fill the message when the user comes from "Continue to join" on the Membership page
+    // e.g. contact.html?plan=allaccess&rate=standard
+    const parameters = new URLSearchParams(window.location.search);
+    const joinPlans = {
+        offpeak: { studentName: 'Off-Peak Student', standardName: 'Off-Peak', studentPrice: 35 },
+        allaccess: { studentName: 'All-Access Student', standardName: 'All-Access', studentPrice: 49 },
+        pro: { studentName: 'Pro & Recovery', standardName: 'Pro & Recovery', studentPrice: 65 }
+    };
+    const NON_STUDENT_EXTRA = 10; // same rule as membership.js
+    const planKey = parameters.get('plan');
+    const isStudent = parameters.get('rate') !== 'standard';
+
+    // Only accept the three real plan names, so the URL can't inject anything else
+    if (planKey && Object.hasOwn(joinPlans, planKey)) {
+        const plan = joinPlans[planKey];
+        const planName = isStudent ? plan.studentName : plan.standardName;
+        const price = isStudent ? plan.studentPrice : plan.studentPrice + NON_STUDENT_EXTRA;
+        message.value = isStudent
+            ? `I would like to join QUAYFORM on the ${planName} membership at €${price}/month (student rate). I have a valid student ID.`
+            : `I would like to join QUAYFORM on the ${planName} membership at €${price}/month.`;
+        firstName.focus();
+    }
+
     const getValidations = () => [
         [firstName, firstNameFeedback, firstName.value.trim().length >= 2 && firstName.value.trim().length <= 50],
         [lastName, lastNameFeedback, lastName.value.trim().length >= 2 && lastName.value.trim().length <= 50],
