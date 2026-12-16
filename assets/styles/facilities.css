@@ -133,11 +133,6 @@ body:has(dialog[open]){
   z-index: -1;
 }
 
-/* Key Information boxes use the page colours (white in light mode, dark in dark mode) */
-#title .btn {
-  background-color: var(--bs-body-bg, #ffffff);
-  color: var(--bs-body-color, #212529);
-}
 
 
 
