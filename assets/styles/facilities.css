@@ -73,31 +73,32 @@ section h4 {
   max-width: none;              
 }
 
+/* Has is a css function, searching for a dialog element with the status of open. There is no delay and it opening (on any dialog). Stops a user from scrolling.*/
+body:has(dialog[open]){
+  overflow: hidden;
+}
 
 /* The dark area covering the screen, hidden until a box is clicked */
 .info-modal {
-  display: none;
-  position: fixed;               /* fixed keeps it on screen even if the page*/
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.25);
+  max-width: min(600px, 90%);
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  border: 0;
+  overscroll-behavior: contain;
   z-index: 2000;
+}
+
+.info-modal::backdrop{
+  background-color:  rgba(0, 0, 0, 0.25);
+
 }
 
 /* The white box */
 .info-modal-box {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 90%;
-  max-width: 600px;
-  max-height: 90%;
+  display: flex;
+  flex-direction: column;
   overflow-y: auto;
   padding: 24px;
-  background-color: #ffffff;
   border-radius: 12px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   text-align: left;
@@ -106,13 +107,39 @@ section h4 {
 /* Black writing in white box */
 .info-modal-box h3 {
   margin: 16px 0 8px 0;
-  color: #000000;
 }
 
 .info-modal-box p {
-  margin: 0 0 20px 0;
-  color: #000000;
+  margin-bottom: 20px;
 }
+
+/* ---------- Facilities section: faded photo behind the content, in light and dark mode ---------- */
+#title {
+  position: relative;
+  isolation: isolate;          /* keeps the photo behind the content but above the section colour */
+}
+
+#title::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/facilities.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.3;                /* photo strength: higher shows more of the photo */
+  z-index: -1;
+}
+
+/* Key Information boxes use the page colours (white in light mode, dark in dark mode) */
+#title .btn {
+  background-color: var(--bs-body-bg, #ffffff);
+  color: var(--bs-body-color, #212529);
+}
+
+
 
 @media (min-width: 768px) {
   #gym .container {
