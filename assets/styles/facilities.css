@@ -113,10 +113,10 @@ body:has(dialog[open]){
   margin-bottom: 20px;
 }
 
-/* ---------- Facilities section: faded photo behind the content, in light and dark mode ---------- */
+/* ---------- Facilities section will now have a  faded photo behind the content, in light and dark mode. This is a requirement ---------- */
 #title {
   position: relative;
-  isolation: isolate;          /* keeps the photo behind the content but above the section colour */
+  isolation: isolate;          /* keeps photo behind the content but above the section colour area */
 }
 
 #title::before {
@@ -131,6 +131,17 @@ body:has(dialog[open]){
   background-position: center;
   opacity: 0.3;                /* photo strength: higher shows more of the photo */
   z-index: -1;
+}
+
+/* Key Information boxes: let the text wrap when the screen is small */
+#title .btn {
+  white-space: normal;        /* let text to wrap onto more lines */
+  overflow-wrap: anywhere;    /* used to split or break a long word if its too long */
+}
+
+/* The facility names will be set to sit on its own line under Key Information section boxes */
+#title .btn small {
+  display: block;
 }
 
 
