@@ -22,12 +22,6 @@ function setupModal(boxId, modalId) {
     }
   };
 }
-// Colm Stapleton JavaScript Code for the request button
-const parameters = new URLSearchParams(window.location.search);
-if (parameters.get('enquiry') === 'tour' ){
-    message.value = 'I would like to request a tour of the facilities at Quayform. I am interested in becoming a member.';
-    firstName.focus();
-}
 
 // Connect each box to its own pop-up
 setupModal("gym-info", "gym-info-modal");
