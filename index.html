@@ -4,9 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Meta tags for SEO - need to fill in later -->
-    <meta name="description" content="Description of the webpage" />
+    <meta
+      name="description"
+      content="QUAYFORM - Dublin Docklands' student-first training, recovery, and social club—located two minutes from the National College of Ireland (NCI) on Mayor Street"
+    />
     <meta name="keywords" content="" />
-    <title>Document</title>
+    <title>Home | QUAYFORM Dublin</title>
     <!-- Link to favicon files -->
 
     <!-- Link to Bootstrap files -->
@@ -29,6 +32,8 @@
     />
     <!-- Link to custom CSS file -->
     <link rel="stylesheet" href="./assets/styles/style.css" />
+    <!-- Comming here so it overides the style.css as the browser reads from top to botton -->
+    <link rel="stylesheet" href="./assets/styles/index.css" />
     <!-- Link to custom JavaScript file - as its a module we don't need defer -->
     <script type="module" src="./assets/js/script.js"></script>
   </head>
@@ -58,7 +63,866 @@
           </button>
         </div>
       </header>
-      <main class="flex-grow-1 space-y-8"></main>
+      <main class="flex-grow-1 space-y-8">
+        <!-- Home page content - Igor -->
+
+        <!-- Hero section -->
+        <section class="p-4 py-8">
+          <!-- Hero banner class that will adjust the hero section (image on the background) -->
+          <div class="hero-banner">
+            <div class="hero-content">
+              <h2 class="h1 fg-primary">
+                Sweat Between Lectures. Recover by the Liffey.
+              </h2>
+
+              <p class="text-lg">
+                A next-gen training space and recovery club in the heart of
+                Dublin Docklands—built for NCI students, creators, and movers.
+              </p>
+
+              <!-- Two buttons  -->
+              <div class="d-flex flex-column gap-3 hero-buttons">
+                <a
+                  class="btn btn-outline theme-primary"
+                  href="./membership.html"
+                  >Placeholder - pending</a
+                >
+                <a
+                  class="btn btn-outline theme-primary"
+                  href="./facilities.html"
+                  >Explore Facilities</a
+                >
+              </div>
+            </div>
+
+            <!-- Hero Image -->
+
+            <img
+              src="./assets/images/homepage_gym-with-docks-view.jpg"
+              alt="Modern gym with cardio machines in a rea with big windows with water view"
+              class="img-fluid rounded-3 mt-6 hero-img"
+            />
+          </div>
+
+          <!-- Key info tiles - 2 per row as mobile wireframe -->
+
+          <div class="row g-3 mt-6 hero-tiles">
+            <div class="col-6">
+              <div class="h-100 p-3 bg-body border rounded-3">
+                <h3 class="h6 fg-primary">2 Mins from NCI</h3>
+                <p class="text-sm mb-0">Right off Mayor Square Luas stop.</p>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="h-100 p-3 bg-body border rounded-3">
+                <h3 class="h6 fg-primary">Student Rates</h3>
+                <p class="text-sm mb-0">
+                  Plans from €35/mo. No annual lock-in.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="h-100 p-3 bg-body border rounded-3">
+                <h3 class="h6 fg-primary">Contrast Therapy</h3>
+                <p class="text-sm mb-0">Finnish sauna & 6°C ice baths..</p>
+              </div>
+            </div>
+
+            <div class="col-6">
+              <div class="h-100 p-3 bg-body border rounded-3">
+                <h3 class="h6 fg-primary">Open Late</h3>
+                <p class="text-sm mb-0">
+                  6 AM early lifst to 11 PM study breaks.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Facilities section -->
+
+        <section class="bg-subtle-primary p-4 py-8">
+          <p class="text-sm fg-2 mb-1">Everything you need</p>
+          <h2 class="h1 fg-primary">Built Different.</h2>
+
+          <p>
+            Three floors of industrial design, boutique studios, and zero wait
+            times for a squat rack.
+          </p>
+
+          <!-- Cards - one under the other as per wireframe -->
+          <div class="space-y-4 facilities-cards">
+            <!-- Card 1 — Facilties - The Lifting Floor -->
+            <div class="card">
+              <img
+                src="./assets/images/homepage_gym_man_preparing_lifting.jpg"
+                alt="Man preparing to deadlift on a liftin platform"
+                class="card-img-top"
+              />
+
+              <div class="card-body">
+                <h3 class="h4 fg-primary">The Lifting Floor</h3>
+                <p class="mb-0">
+                  Custom Eleiko power racks, competition plates, and dedicated
+                  deadlift platforms overlooking the Docklands. Whether you’re
+                  hitting a morning push day or chasing a new PB, you’ll never
+                  queue for a bench.
+                </p>
+              </div>
+            </div>
+
+            <!-- Card 2 — Facilities - The Sweat Studios  -->
+            <div class="card">
+              <img
+                src="./assets/images/homepage_gym_coople_spinning.jpg"
+                alt="Couple looking to each other and laughing while spinning"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h3 class="h4 fg-primary">The Sweat Studios</h3>
+
+                <p class="mb-0">
+                  Soundproofed, low-lit studios powered by club-grade audio.
+                  Choose from beat-driven Spin, Reformer Pilates, BoxFit, and
+                  HYROX prep—all led by Dublin’s best coaches.
+                </p>
+              </div>
+            </div>
+
+            <!-- Card 3 - Facilities - Recovery & Fuel -->
+            <div class="card">
+              <img
+                src="./assets/images/homepage_gym_sauna_recovery.jpg"
+                alt="Empty wooden sauna"
+                class="card-img-top"
+              />
+              <div class="card-body">
+                <h3 class="h4 fg-primary">Recovery & Fuel</h3>
+
+                <p class="mb-0">
+                  Decompress after exams in our cedar sauna and cold plunge
+                  pools, then grab an iced matcha or whey shake at the Fuel Bar
+                  with free high-speed Wi-Fi and study booths.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Todays classes section -->
+        <section class="p-4 py-8">
+          <div class="classes-header">
+            <h2 class="h1 fg-primary">Today's Classes</h2>
+            <!-- Adding the filter tab - Each data filter matches the data-day we have for each card. Nowrap to make sure they keep in one line -->
+            <div class="d-flex flex-nowrap gap-2 mb-4 class-days">
+              <button
+                type="button"
+                class="btn btn-solid theme-primary btn-sm"
+                data-filter="monday"
+              >
+                Mon
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="tuesday"
+              >
+                Tue
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="wednesday"
+              >
+                Wed
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="thursday"
+              >
+                Thu
+              </button>
+
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="friday"
+              >
+                Fri
+              </button>
+
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="saturday"
+              >
+                Sat
+              </button>
+
+              <button
+                type="button"
+                class="btn btn-outline theme-primary btn-sm"
+                data-filter="sunday"
+              >
+                Sun
+              </button>
+            </div>
+          </div>
+          <!-- Class rows - one under the other as per wireframe -->
+          <div class="space-y-4">
+            <!-- Class 1 - Todays Class - Docklands Ride & Burn -->
+            <!-- Monday data-day will be used for the filter -->
+            <div class="card" data-day="monday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">07:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Docklands Ride & Burn</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Ciara - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime HYROX Engine -->
+            <div class="card" data-day="monday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">01:15 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Lunchtime HYROX Engine</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Derek - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+            <div class="card" data-day="monday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">06:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - HYROX Engine -->
+            <div class="card" data-day="tuesday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">07:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">HYROX Engine</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Derek - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime Docklands Ride & Burn -->
+            <!-- Tuesday data-day will be used for the filter -->
+            <div class="card" data-day="tuesday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">01:15 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Lunchtime Docklands Ride & Burn</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Ciara - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+            <div class="card" data-day="tuesday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">06:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - Docklands Ride & Burn -->
+            <!-- Wednesday data-day will be used for the filter -->
+            <div class="card" data-day="wednesday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">07:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Docklands Ride & Burn</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Ciara - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime HYROX Engine -->
+            <div class="card" data-day="wednesday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">01:15 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Lunchtime HYROX Engine</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Derek - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+            <div class="card" data-day="wednesday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">06:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - HYROX Engine -->
+            <div class="card" data-day="thursday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">07:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">HYROX Engine</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Derek - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime Docklands Ride & Burn -->
+            <!-- Thursday data-day will be used for the filter -->
+            <div class="card" data-day="thursday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">01:15 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Lunchtime Docklands Ride & Burn</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Ciara - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+
+            <div class="card" data-day="thursday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">06:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - Docklands Ride & Burn -->
+            <!-- Friday data-day will be used for the filter -->
+            <div class="card" data-day="friday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">07:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Docklands Ride & Burn</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Ciara - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Lunchtime HYROX Engine -->
+            <div class="card" data-day="friday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">01:15 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Lunchtime HYROX Engine</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Derek - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Dusk Reformer Flow -->
+
+            <div class="card" data-day="friday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">06:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Dusk Reformer Flow</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - Docklands Run Club -->
+            <!-- Saturday data-day will be used for the filter -->
+            <div class="card" data-day="saturday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">08:00 AM - 60 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Docklands Run Club</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Usain Bolt - Mayor Square</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - BoxFit Saturday -->
+            <div class="card" data-day="saturday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Cardio</span>
+                  <span class="text-sm fg-2">11:00 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">BoxFit Saturday</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Shounak - Studio 1</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - HYROX Weekend Prep -->
+
+            <div class="card" data-day="saturday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">04:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">HYROX Weekend Prep</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Matthew - Turf Zone</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 4 - Todays Class - Saturday Powerlifting -->
+            <div class="card" data-day="saturday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Strength</span>
+                  <span class="text-sm fg-2">04:00 PM - 50 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Saturday Powerlifting</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Colm - Lifting Floor</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 1 - Todays Class - Sunday Slow Flow Yoga -->
+            <!-- Sunday data-day will be used for the filter -->
+            <div class="card" data-day="sunday">
+              <div class="card-body">
+                <!-- Top - Tag left and time on the right as per wireframe -->
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">09:30 AM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Sunday Slow Flow Yoga</h3>
+
+                <!-- Bottom - COach left and butoon tirhgt as per wireframe -->
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Igor - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 2 - Todays Class - Pilates -->
+            <div class="card" data-day="sunday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Mobility</span>
+                  <span class="text-sm fg-2">12:00 PM - 45 mins</span>
+                </div>
+                <h3 class="h4 fg-primary">Pilates</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">Coach Aoife - Studio 2</p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Class 3 - Todays Class - Sauna & Pool Recovery -->
+            <div class="card" data-day="sunday">
+              <div class="card-body">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-1"
+                >
+                  <span class="badge badge-subtle theme-primary">Recovery</span>
+                  <span class="text-sm fg-2">03:00 PM - 2 Hours</span>
+                </div>
+                <h3 class="h4 fg-primary">Sauna & Pool Recovery</h3>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <p class="text-sm mb-0">
+                    Coach Michael Phelps - Sauna and Pool
+                  </p>
+
+                  <button
+                    type="button"
+                    class="btn btn-solid theme-primary btn-sm"
+                  >
+                    Book Spot
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Members reviews -->
+        <section class="bg-subtle-primary p-4 py-8">
+          <h2 class="h1 fg-primary">Members Reviews</h2>
+
+          <!-- Review cards - one under the other on mobile, as per wireframe -->
+          <div class="space-y-4">
+            <!-- Review 1 - Cristiano Ronaldo -->
+            <!-- The figure will group everything as one item/frame so, the score, comment, and reviewer are the same item  -->
+            <figure class="card">
+              <div class="card-body">
+                <!-- This time I needed to use the aria-label for acessbility as we have the star icons -->
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+                <!-- The blockquote is also for acessbility - vision impaired using screen readers will know the quotes are from a specific person as it is tight together using the figure -->
+                <blockquote class="blockquote">
+                  <p>
+                    "Literally a two-minute walk from my business lectures at
+                    NCI. The lighting is unreal, the equipment is brand new, and
+                    the iced protein coffees at the front desk are dangerous for
+                    my bank account."
+                  </p>
+                </blockquote>
+                <!-- The figcaption assigns this specific figure to someone so, in this case, this figure (review) is labeled to Cristiano Ronaldo -->
+                <figcaption class="blockquote-footer mb-0">
+                  Cristiano Ronaldo, 3rd Year Marketing (NCI)
+                </figcaption>
+              </div>
+            </figure>
+
+            <!-- Review 2 - Lionel Messi -->
+            <figure class="card">
+              <div class="card-body">
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+
+                <blockquote class="blockquote">
+                  <p>
+                    "Switched from a big-box gym in the city centre and haven't
+                    looked back. You actually get a squat rack at 5 PM, and
+                    jumping into the sauna and cold plunge after a heavy leg day
+                    is elite."
+                  </p>
+                </blockquote>
+
+                <figcaption class="blockquote-footer mb-0">
+                  Lionel Messi, MSc Data Analytics (NCI)
+                </figcaption>
+              </div>
+            </figure>
+
+            <!-- Review 3 - Ronaldinho Gaucho -->
+            <figure class="card">
+              <div class="card-body">
+                <p class="fg-primary mb-2" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
+
+                <blockquote class="blockquote">
+                  <p>
+                    "The Saturday morning Docklands Run Club into a group
+                    stretch is the best way I’ve met people since moving to
+                    Dublin. Doesn’t feel intimidating at all—just really good
+                    energy."
+                  </p>
+                </blockquote>
+                <figcaption class="blockquote-footer mb-0">
+                  Ronaldinho Gaucho, Computing Student (NCI)
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Membership CTA - last section as per wireframe-->
+        <section class="p-4 py-8 text-center">
+          <h2 class="h1 fg-primary">Your Third Space in the Docklands</h2>
+          <p class="text-lg">
+            Ditch the cramped, fluorescent-lit gyms. Lock in a flexible,
+            student-friendly membership with zero joining fees this semester and
+            instant access to the app.
+          </p>
+          <!-- Link to Membership page -->
+          <a
+            class="btn btn-solid theme-primary btn-lg"
+            href="./membership.html"
+          >
+            Apply For Membership
+          </a>
+        </section>
+
+        <!-- End of home content -->
+      </main>
       <footer class="container-fluid bg-1 mt-8 p-4">
         <div class="row mb-9 pb-9 md:mb-0 md:pb-0">
           <div class="col-12 md:col-4 lg:col-3">

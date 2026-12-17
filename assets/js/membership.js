@@ -18,10 +18,11 @@ const priceToggles = document.querySelectorAll('input[name="priceType"]');
 
 if (priceToggles.length > 0) {
   // ---------- Plan data: one place to change names and prices ----------
+  // studentName is shown for students, standardName for non-students
   const plans = {
-    offpeak: { name: 'Off-Peak Student', studentPrice: 35 },
-    allaccess: { name: 'All-Access Student', studentPrice: 49 },
-    pro: { name: 'Pro & Recovery', studentPrice: 65 }
+    offpeak: { studentName: 'Off-Peak Student', standardName: 'Off-Peak', studentPrice: 35 },
+    allaccess: { studentName: 'All-Access Student', standardName: 'All-Access', studentPrice: 49 },
+    pro: { studentName: 'Pro & Recovery', standardName: 'Pro & Recovery', studentPrice: 65 }
   };
   const NON_STUDENT_EXTRA = 10; // non-students pay €10 extra per tier
 
@@ -50,6 +51,10 @@ if (priceToggles.length > 0) {
     return priceType === 'student' ? base : base + NON_STUDENT_EXTRA;
   };
 
+  // Name of a plan for the current price type, e.g. "Off-Peak Student" or "Off-Peak"
+  const nameFor = (planKey) =>
+    priceType === 'student' ? plans[planKey].studentName : plans[planKey].standardName;
+
   // e.g. "€49/month"
   const priceLabel = (planKey) => `€${priceFor(planKey)}/month`;
 
@@ -66,6 +71,9 @@ if (priceToggles.length > 0) {
       document.querySelector(`.price[data-price="${planKey}"]`).textContent = `€${priceFor(planKey)}`;
       // Small price under each plan name in the table
       document.querySelector(`.compare-price[data-price="${planKey}"]`).textContent = priceLabel(planKey);
+      // Plan name on each card heading and on each table button
+      document.querySelector(`.plan-card[data-plan="${planKey}"] h3`).textContent = nameFor(planKey);
+      document.querySelector(`.compare-select[data-plan="${planKey}"]`).textContent = nameFor(planKey);
     });
 
     // "Student rate" / "Non-student rate" line on every card
@@ -96,8 +104,10 @@ if (priceToggles.length > 0) {
       summary.hidden = true;
       return;
     }
-    summaryName.textContent = plans[selectedPlan].name;
-    summaryPrice.textContent = `${priceLabel(selectedPlan)} (${priceType === 'student' ? 'student' : 'non-student'} rate)`;
+    summaryName.textContent = nameFor(selectedPlan);
+    // Students see "(student rate)" after the price; non-students see the price only
+    summaryPrice.textContent =
+      priceType === 'student' ? `${priceLabel(selectedPlan)} (student rate)` : priceLabel(selectedPlan);
     // Pass the choice to the Contact page, e.g. contact.html?plan=pro&rate=student
     summaryLink.href = `./contact.html?plan=${selectedPlan}&rate=${priceType}`;
     summary.hidden = false;
@@ -132,7 +142,7 @@ if (priceToggles.length > 0) {
     updateSummary();
     announce(
       selectedPlan
-        ? `${plans[selectedPlan].name} selected at ${priceLabel(selectedPlan)}.`
+        ? `${nameFor(selectedPlan)} selected at ${priceLabel(selectedPlan)}.`
         : 'Plan choice cleared.'
     );
   };
