@@ -62,7 +62,7 @@ function validateNewsletterSignup(event) {
     message.className = "form-text text-danger";
   } else {
     // If the credientals were properly followed, it will be fine and show a thank-you and clear the box
-    message.textContent = "Thanks for subscribing! Look out for the next Get the Drop email.";
+    message.textContent = "Thanks for subscribing! Look out for the next 'Get the Drop email'.";
     message.className = "form-text text-success";
     newsletterForm.reset();
   }
