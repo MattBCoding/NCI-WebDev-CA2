@@ -74,12 +74,21 @@
             <a class="nav-link" href="./membership.html">Membership</a>
             <a class="nav-link" href="./contact.html">Contact</a>
           </nav>
-          <button
-            class="col-auto btn btn-solid theme-primary w-7 me-4"
-            type="button"
-          >
-            Join Now
-          </button>
+          <!-- Container for the buttons on the right side of the header -->
+          <div class="button-group d-flex align-items-center col-auto">
+            <!-- Light/Dark mode toggle button -->
+            <button
+              class="btn btn-outline theme-primary w-4 me-4"
+              type="button"
+              id="toggle-theme"
+            >
+              <span class="material-symbols-outlined">dark_mode</span>
+              <span class="material-symbols-outlined" hidden>light_mode</span>
+            </button>
+            <button class="btn btn-solid theme-primary w-7 me-4" type="button">
+              Join Now
+            </button>
+          </div>
         </div>
       </header>
       <main class="flex-grow-1 space-y-8">

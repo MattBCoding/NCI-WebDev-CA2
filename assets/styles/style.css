@@ -114,3 +114,15 @@ body {
     width: 250px;
   }
 }
+
+/* Media query for desktop navigation menu */
+@media (min-width: 768px) and (max-width: 800px) {
+  /* Adjust nav button padding and h1 size due to new theme toggle button */
+  .nav-link {
+    padding: 0.375rem 0.60rem;
+  }
+
+  header h1 {
+    font-size: 1.65rem;
+  }
+}
