@@ -65,11 +65,28 @@
         <section class="bg-1 position-relative overflow-hidden p-4 py-8">
           <div class="container-fluid">
             <!-- Hero/Intro Section -->
-            <img
+            <!-- <img
               src="./assets/images/gym-dumbell-area.jpg"
               alt="A gym free weights area showing four benches in front of a weight rack full of dumbells and a large mirror"
               class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-25"
-            />
+            /> -->
+            <picture>
+              <!-- Portrait image for smaller width mobile screens -->
+              <source
+                media="(max-width: 767.98px)"
+                srcset="./assets/images/gym-dumbell-area-portrait-small.jpg"
+              />
+              <!-- Larger images for tablet and desktop screens -->
+               <img
+                 src="./assets/images/gym-dumbell-area-1920.jpg"
+                 srcset="./assets/images/gym-dumbell-area-1280.jpg 1280w, ./assets/images/gym-dumbell-area-1920.jpg 1920w"
+                 sizes="100vw"
+                 width="1920"
+                 height="1281"
+                 alt="A gym free weights area showing benches and dumbells"
+                 class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-25"
+               />
+            </picture>
             <div class="position-relative z-1 py-6">
               <h2 class="h1 fg-primary">Pull Up or Reach Out</h2>
               <p class="mt-4">
