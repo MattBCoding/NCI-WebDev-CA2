@@ -1,3 +1,7 @@
+/* Setting font for site */
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+}
 /* Basic custom colour overrides for Bootstrap 6. 
    Reset not needed as included in Bootstrap */
 :root,
