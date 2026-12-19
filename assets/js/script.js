@@ -54,7 +54,7 @@ if (contactForm && confirmDialog) {
         message.value = 'I would like to request a tour of the facilities at Quayform. I am interested in becoming a member.';
         firstName.focus();
     }
-    
+    // End of Colm Stapleton JavaScript Code
 
     const getValidations = () => [
         [firstName, firstNameFeedback, firstName.value.trim().length >= 2 && firstName.value.trim().length <= 50],
