@@ -1,3 +1,5 @@
+// author: Matthew Bodden
+
 const openingHoursList = document.getElementById('openingHours');
 const openStatus = document.getElementById('openStatus');
 
@@ -63,20 +65,29 @@ if (openingHoursList && openStatus) {
         
         // is it before opening time
         if (currentTimeMinutes < openTimeMinutes) {
-            return 'Closed';
+            return "Closed, open's today at " + todayOpenTime;
         // is it during opening hours
         } else if (currentTimeMinutes >= openTimeMinutes && currentTimeMinutes < closeTimeMinutes) {
             // check if closing soon
             if (closeTimeMinutes - currentTimeMinutes <= CLOSING_TIME_SOON_MINUTES) {
-                return 'Closing soon';
+                return 'Closing soon, open until ' + todayCloseTime;
             }
             // if not closing soon, still open
-            return 'Open';
+            return 'Open now, closes at ' + todayCloseTime;
         } else {
             // is it after closing time
-            return 'Closed';
+            return "Closed, open's tomorrow at " + openingHours[(todayIndex + 1) % 7].open;
         }
     }
 
-    openStatus.textContent = getStatus();
+    // set the data-state attribute based on the current status
+    const status = getStatus();
+    if (status.startsWith('Open now')) {
+        openStatus.setAttribute('data-state', 'open');
+    } else if (status.startsWith('Closing soon')) {
+        openStatus.setAttribute('data-state', 'closing-soon');
+    } else {
+        openStatus.setAttribute('data-state', 'closed');
+    }
+    openStatus.textContent = status;
 }
