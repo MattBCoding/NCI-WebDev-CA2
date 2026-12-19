@@ -1,4 +1,5 @@
-// author: Matthew Bodden
+// Custom JavaScript file for displaying opening hours indicator in footer
+// Author: Matthew Bodden
 
 const openingHoursList = document.getElementById('openingHours');
 const openStatus = document.getElementById('openStatus');
