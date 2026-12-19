@@ -46,6 +46,15 @@ if (contactForm && confirmDialog) {
             : `I would like to join QUAYFORM on the ${planName} membership at €${price}/month.`;
         firstName.focus();
     }
+    // End of Shonuak Roy JavaScript Code
+
+    // Colm Stapleton start of JavaScript Code
+    //e.g ./contact.html?enquiry=tour
+    if (parameters.get('enquiry') === 'tour'){
+        message.value = 'I would like to request a tour of the facilities at Quayform. I am interested in becoming a member.';
+        firstName.focus();
+    }
+    
 
     const getValidations = () => [
         [firstName, firstNameFeedback, firstName.value.trim().length >= 2 && firstName.value.trim().length <= 50],
