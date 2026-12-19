@@ -32,6 +32,7 @@
     <link rel="stylesheet" href="./assets/styles/facilities.css" />
     <!-- Link to custom JavaScript file - defer means that it will be executed after the HTML is parsed -->
     <script src="./assets/js/facilities.js" defer></script>
+    <script src="./assets/js/newsletter.js" defer></script>
   </head>
 
   <!-- This is the body for the Gym Website-->
@@ -364,23 +365,24 @@
   <!-- This is the form area where a user can input their email address to subscribe-->
         <form id="newsletter-form">
          <div class="form-field">
-            <label for="newsletter-email" class="form-label">Email address</label>
+            <label for="newsletter-email" class="form-label fg-failure">Email address</label>
               <input
                type="email"
               class="form-control"
               id="newsletter-email"
                placeholder="name@example.com"
                />
-            <div class="form-text">
+
+               <!-- There will be an error or thank-you message shown -->
+                <div id="newsletter-message" class="form-text" role="status"></div>
+            
+                <div class="form-text">
                We'll never share your email with anyone else.
             </div>
           </div>
              <button type="submit" id="newsletter-submit" class="btn btn-solid theme-primary my-3">
                Subscribe
              </button>
-
-  <!-- There will be an error or thank-you message shown -->
-          <div id="newsletter-message" class="form-text" role="status"></div>
         </form>
           </div>
         </div>
