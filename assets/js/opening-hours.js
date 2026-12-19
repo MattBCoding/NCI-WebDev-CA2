@@ -40,7 +40,31 @@ if (openingHoursList && openStatus) {
         close: '18:00'
     };
     const CLOSING_TIME_SOON_MINUTES = 60;
-    
+    const BANK_HOLIDAYS_2027 = [
+        '2027-01-01',
+        '2027-02-01',
+        '2027-03-17',
+        '2027-03-29',
+        '2027-05-03',
+        '2027-06-07',
+        '2027-08-02',
+        '2027-10-25',
+        '2027-12-25',
+        '2027-12-26'
+    ];
+
+    const isBankHoliday = (date, dayOffset = 0) => {
+        const targetDate = new Date(date);
+        targetDate.setDate(targetDate.getDate() + dayOffset);
+        const year = targetDate.getFullYear();
+        // get the month as number, pad with leading zero if necessary - month is zero-indexed in JavaScript Date objects
+        const month = String(targetDate.getMonth() + 1).padStart(2, '0');
+        // get the day as number, pad with leading zero if necessary
+        const day = String(targetDate.getDate()).padStart(2, '0');
+        const targetDateString = `${year}-${month}-${day}`;
+        return BANK_HOLIDAYS_2027.includes(targetDateString);
+    }
+
     const getStatus = () => {
         // today's date
         const now = new Date();
@@ -48,9 +72,11 @@ if (openingHoursList && openStatus) {
         const todayIndex = now.getDay();
         // get today's opening hours
         let todayHours = openingHours[todayIndex];
-        // need to identify if today is a bank holiday somehow
-        const isBankHoliday = false;
-        if (isBankHoliday) {
+        // need to identify if today is a bank holiday
+        const isBankHolidayToday = isBankHoliday(now);
+        // need to identify if tomorrow is a bank holiday for tomorrow's opening hours
+        const isBankHolidayTomorrow = isBankHoliday(now, 1);
+        if (isBankHolidayToday) {
             todayHours = bankHolidayHours;
         }
         // extract opening and closing times for today
@@ -77,7 +103,7 @@ if (openingHoursList && openStatus) {
             return 'Open now, closes at ' + todayCloseTime;
         } else {
             // is it after closing time
-            return "Closed, open's tomorrow at " + openingHours[(todayIndex + 1) % 7].open;
+            return "Closed, open's tomorrow at " + (isBankHolidayTomorrow ? bankHolidayHours.open : openingHours[(todayIndex + 1) % 7].open);
         }
     }
 
