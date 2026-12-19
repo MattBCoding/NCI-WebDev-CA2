@@ -37,6 +37,7 @@
     <!-- Membership page styles and script (Shounak) -->
     <link rel="stylesheet" href="./assets/styles/membership.css" />
     <script type="module" src="./assets/js/membership.js"></script>
+    <script src="./assets/js/newsletter.js" defer></script>
   </head>
   <body class="bg-body">
     <div
@@ -411,23 +412,28 @@
               "Get the Drop" - Weekly class drops, student pop-ups, and
               Docklands run club invites.
             </p>
-            <form>
-              <div class="form-field">
-                <label for="fieldText" class="form-label">Email address</label>
-                <input
-                  type="email"
-                  class="form-control"
-                  id="fieldText"
-                  placeholder="name@example.com"
-                />
+             <!-- This is the form area where a user can input their email address to subscribe-->
+        <form id="newsletter-form">
+         <div class="form-field">
+            <label for="newsletter-email" class="form-label fg-failure">Email address</label>
+              <input
+               type="email"
+              class="form-control"
+              id="newsletter-email"
+               placeholder="name@example.com"
+               />
+
+               <!-- There will be an error or thank-you message shown -->
+                <div id="newsletter-message" class="form-text" role="status"></div>
+            
                 <div class="form-text">
-                  We'll never share your email with anyone else.
-                </div>
-              </div>
-              <button type="submit" class="btn btn-solid theme-primary my-3">
-                Subscribe
-              </button>
-            </form>
+               We'll never share your email with anyone else.
+            </div>
+          </div>
+             <button type="submit" id="newsletter-submit" class="btn btn-solid theme-primary my-3">
+               Subscribe
+             </button>
+        </form>
           </div>
         </div>
         <!-- Mobile Navigation Menu -->
