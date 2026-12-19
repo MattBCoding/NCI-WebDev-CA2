@@ -34,6 +34,7 @@
     <link rel="stylesheet" href="./assets/styles/style.css" />
     <!-- Link to custom JavaScript file - as its a module we don't need defer -->
     <script type="module" src="./assets/js/script.js"></script>
+    <script src="./assets/js/opening-hours.js" defer></script>
     <script src="./assets/js/newsletter.js" defer></script>
   </head>
   <body class="bg-body">
@@ -424,10 +425,13 @@
             <hr class="w-75 mx-auto sm:d-none" />
           </div>
           <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-            <h2 class="h3">Opening Hours</h2>
-            <p>Mon - Fri: 06:00am - 11:00pm</p>
-            <p>Sat - Sun: 07:30am - 09:00pm</p>
-            <p>Bank Holidays: 08:00am - 06:00pm</p>
+            <h2 class="h3" id="hoursHeading">Opening Hours</h2>
+            <p id="openStatus" class="open-status"></p>
+            <div id="openingHours" class="opening-hours" aria-labelledby="hoursHeading">
+              <p data-opening-days="1 2 3 4 5">Mon - Fri: 06:00am - 11:00pm</p>
+              <p data-opening-days="6 0">Sat - Sun: 07:30am - 09:00pm</p>
+              <p data-opening-days="bank-holiday">Bank Holidays: 08:00am - 06:00pm</p>
+            </div>
         </div>
         <div class="col-12 lg:col-3">
               <hr class="w-75 mx-auto lg:d-none" />
