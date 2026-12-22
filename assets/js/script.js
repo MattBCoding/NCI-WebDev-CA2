@@ -174,3 +174,44 @@ if (contactForm && confirmDialog) {
     });
   });
 }
+
+/* Igor - JS Code for dark/light mode toggle using style set up by Matthew - located in the header of each page.
+If the user never clicked on the toggle option, it will follow the prefer-color-scheme set up in the device.
+If they click at anytime, the specific choice is saved in locaStorage so it keeps consistent when moving accross pages and for next visits*/
+const themeButton = document.getElementById("toggle-theme");
+
+if (themeButton) {
+  const themeIcons = themeButton.querySelectorAll("span");
+
+  /* Shows the correct icon to the user */
+  function showIcon(theme) {
+    themeIcons[0].hidden = theme === "dark";
+    themeIcons[1].hidden = theme === "light";
+  }
+
+  /* When the user opens the page it will be using the saved choice if there is any, if not, it will use the device settings*/
+  let currentTheme = localStorage.getItem("theme");
+  if (currentTheme) {
+    document.documentElement.style.colorScheme = currentTheme;
+  } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    currentTheme = "dark";
+  } else {
+    currentTheme = "light";
+  }
+  showIcon(currentTheme);
+
+  /* Switch between modes when the button is clicked.
+When clicked, it switches to the other mode, apply the set up, save and update/change the icon */
+  themeButton.addEventListener("click", () => {
+    if (currentTheme === "dark") {
+      currentTheme = "light";
+    } else {
+      currentTheme = "dark";
+    }
+    document.documentElement.style.colorScheme = currentTheme;
+    localStorage.setItem("theme", currentTheme);
+    showIcon(currentTheme);
+  });
+}
+
+/* Igor - End of the dark/light mode - JS */
