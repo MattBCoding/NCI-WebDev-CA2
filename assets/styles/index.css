@@ -70,7 +70,6 @@ Note, I have tested and everything seems to be fine for iPhone, etc... but when 
 
 /* Media query for screens 565px or smaller. In this breakpoint, 
 the buttons were getting to small so, they will be split in two lines and will show bigger for easier navigation */
-
 @media (max-width: 565px) {
   .class-days {
     flex-wrap: wrap;
