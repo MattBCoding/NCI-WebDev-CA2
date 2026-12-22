@@ -9,7 +9,6 @@ const contactForm = document.getElementById("contactForm");
 const confirmDialog = document.getElementById("confirmDialog");
 
 if (contactForm && confirmDialog) {
-  console.log("got form element and dialog");
   // get elements
   const firstName = document.getElementById("fieldFirstName");
   const lastName = document.getElementById("fieldLastName");
@@ -153,15 +152,7 @@ if (contactForm && confirmDialog) {
       return;
     }
 
-    // If form is valid - print to console, display confirmation modal
-    console.log("Form submitted successfully");
-    console.log("Form data:", {
-      firstName: firstName.value.trim(),
-      lastName: lastName.value.trim(),
-      email: email.value.trim(),
-      phone: phone.value.trim(),
-      message: message.value.trim(),
-    });
+    // If form is valid
     confirmName.textContent = firstName.value.trim();
     confirmEmail.textContent = email.value.trim();
     dialogInstance.show();
